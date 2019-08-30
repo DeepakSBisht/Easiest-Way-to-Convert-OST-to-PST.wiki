@@ -8,6 +8,7 @@ Here is a list of some other popular reasons behind OST file corruption.
 * Hard drive failure
 * Virus-infected system
 * Network connection failure
+
 If you are using the OST file, make sure the virus does not infect your machine.
 
 ## How to recover data from the corrupted OST file?
